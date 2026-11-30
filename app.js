@@ -1,4 +1,4 @@
-const SEPOLIA = "0xaa36a7";
+const SEPOLIA = "0xF97865eC1b85D265e5c404267A09026A4eb81c9C";
 const ABI = [
   "function sign(string message)",
   "function total() view returns (uint256)",
