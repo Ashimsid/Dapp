@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Etched – On-chain Guestbook</title>
+<title>GENPLIX – On-chain Guestbook</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <nav>
-    <div class="logo"><i></i>Etched</div>
+    <div class="logo"><i></i>GENPLIX</div>
     <button class="btn" id="connect">Connect wallet</button>
   </nav>
 
   <h1>Leave your mark, <span>forever</span>.</h1>
-  <p class="sub">A public guestbook living entirely on the Sepolia testnet. No servers, no database – just your wallet and a smart contract.</p>
+  <p class="sub">A public guestbook,just your wallet and see the magic.</p>
 
   <!-- ====== CONTRACT ADDRESS (SEPOLIA) ====== -->
   <div class="card" id="ca-card">
@@ -23,10 +23,6 @@
       <code id="ca-display" class="empty">Contract address not set yet</code>
       <button class="ghost" id="ca-copy" hidden>Copy</button>
       <a id="ca-link" href="#" target="_blank" rel="noopener" hidden>Etherscan ↗</a>
-    </div>
-    <div class="ca" id="ca-setter" style="margin-top:10px">
-      <input id="ca-input" placeholder="Paste deployed Sepolia address (0x…)" spellcheck="false">
-      <button class="ghost" id="ca-save">Use address</button>
     </div>
   </div>
   <!-- ====== /CONTRACT ADDRESS ====== -->
@@ -50,7 +46,7 @@
     <div id="list"><div class="empty-state">Connect your wallet to load entries.</div></div>
   </div>
 
-  <footer>Testnet only · messages are public and cannot be deleted.</footer>
+  <footer>Disclaimer · Messages are public and cannot be deleted.</footer>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
