@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Etched – On-chain Guestbook</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="logo"><i></i>Etched</div>
+    <button class="btn" id="connect">Connect wallet</button>
+  </nav>
+
+  <h1>Leave your mark, <span>forever</span>.</h1>
+  <p class="sub">A public guestbook living entirely on the Sepolia testnet. No servers, no database – just your wallet and a smart contract.</p>
+
+  <!-- ====== CONTRACT ADDRESS (SEPOLIA) ====== -->
+  <div class="card" id="ca-card">
+    <div class="lbl">Smart contract · Sepolia</div>
+    <div class="ca">
+      <code id="ca-display" class="empty">Contract address not set yet</code>
+      <button class="ghost" id="ca-copy" hidden>Copy</button>
+      <a id="ca-link" href="#" target="_blank" rel="noopener" hidden>Etherscan ↗</a>
+    </div>
+    <div class="ca" id="ca-setter" style="margin-top:10px">
+      <input id="ca-input" placeholder="Paste deployed Sepolia address (0x…)" spellcheck="false">
+      <button class="ghost" id="ca-save">Use address</button>
+    </div>
+  </div>
+  <!-- ====== /CONTRACT ADDRESS ====== -->
+
+  <p id="status"></p>
+
+  <div class="stats">
+    <span class="pill">Signatures <b id="total">–</b></span>
+    <span class="pill">Network <b id="net">–</b></span>
+    <span class="pill">Wallet <b id="who">not connected</b></span>
+  </div>
+
+  <div class="card">
+    <div class="lbl">Sign the guestbook</div>
+    <textarea id="text" maxlength="280" placeholder="Say something that lasts…"></textarea>
+    <div class="row"><span class="cnt"><span id="len">0</span>/280</span><button class="btn" id="sign" disabled>Sign on-chain</button></div>
+  </div>
+
+  <div class="card">
+    <div class="row" style="margin:0 0 6px"><div class="lbl" style="margin:0">Latest entries</div><button class="ghost" id="refresh">Refresh</button></div>
+    <div id="list"><div class="empty-state">Connect your wallet to load entries.</div></div>
+  </div>
+
+  <footer>Testnet only · messages are public and cannot be deleted.</footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
